@@ -1,0 +1,25 @@
+total_revenue
+23000
+total_orders
+5
+average_order_value
+4600
+highest_order_value
+7000
+month	monthly_revenue
+01	7000
+02	3000
+03	7000
+04	6000
+customer_name	total_spending
+Kumar	7000
+Mani	6000
+Arun	5000
+Bala	3000
+Ravi	2000
+customer_name	total_spending
+Kumar	7000
+product_name	category	total_quantity	price	total_revenue
+Laptop	Electronics	2	50000	100000
+Chair	Furniture	1	5000	5000
+Mouse	Electronics	5	800	4000
